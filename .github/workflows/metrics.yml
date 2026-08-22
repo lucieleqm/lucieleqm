@@ -26,20 +26,20 @@ jobs:
           base: ""
       
           extras_css: |
-            h2, h3, fields: {
-              color: #029177
+            h2, h3, .field, a: {
+              color: #029177;
             }
-            * {
-              color: #8bd2ce
+            .lang-name, span {
+              color: #8bd2ce;
             }
-            @media (prefers-color-scheme: light)
-            h2, h3, .field { 
-            color: #1a7a63 !important
+            @media (prefers-color-scheme: light) {
+              h2, h3, .field, a { 
+                color: #1a7a63 !important;
+              }
+              .lang-name, span { 
+                color: #4a5568 !important;
+              }
             }
-            * { 
-              color: #4a5568 !important
-            }
-
           # Plugin de linguagens de programação
           plugin_languages: yes
           plugin_languages_sections: most-used
