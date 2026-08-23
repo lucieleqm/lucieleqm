@@ -1,11 +1,11 @@
-<img src="./assets/green.gif" width="100%" height=12/>
-<img src="./assets/carbon-seti.svg"/>
-<img src="./assets/green.gif" width="100%" height=12/>
+<div align="center">
+  <img src="./assets/carbon-seti.svg" width="90%"/> 
+</div>
 <!-- <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" /> -->
 <!-- Tech Stacks -->
 <div align="center">
   <h2 align="left">Tecnologias</h2>
-    <img src="https://skillicons.dev/icons?i=java,spring,ts,js,html,css,figma,sequelize,prisma,postgresql,mysql,postman,linux,&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java,spring,ts,js,html,css,figma,sequelize,prisma,postgresql,mysql,postman,linux,git&theme=light" width="90%"/>
 </div>
 <!-- Stats -->
 <div align="center">
