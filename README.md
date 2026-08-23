@@ -1,4 +1,4 @@
-<img src="./assets/green.gif" width="100%" height=10/>
+<img src="./assets/green.gif" width="100%" height=20/>
 <!-- Stats -->
 <img src="./assets/carbon-seti.svg"/>
 <!-- <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" />

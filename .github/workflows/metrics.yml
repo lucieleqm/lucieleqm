@@ -27,10 +27,10 @@ jobs:
       
           extras_css: |
             h2, h3, .field, a: {
-              color: #029177;
+              color: #029177 !important;
             }
             .lang-name, span {
-              color: #8bd2ce;
+              color: #8bd2ce !important;
             }
             @media (prefers-color-scheme: light) {
               h2, h3, .field, a { 
